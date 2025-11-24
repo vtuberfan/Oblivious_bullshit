@@ -163,7 +163,7 @@ jobs:
     
     - name: Notify deployment
       if: always()
-      uses: actions/github-script@v6
+      uses: actions/github-script@v8
       with:
         script: |
           const status = '${{ job.status }}';
